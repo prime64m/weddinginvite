@@ -25,7 +25,7 @@ export const WEDDING_CONFIG = {
   // Groom & Bride details for cards (Hindi) - Groom first as per card
   groom: {
     name: 'चि. सौरभ आनंद',
-    parentNames: 'सुपुत्र श्री रजनीश शेखर झा एवं स्व. वंदना झा',
+    parentNames: 'सुपुत्र श्री रजनीश शेखर झा एवं स्व. बंदना झा',
     details: 'निवासी- आज़ाद चौक सहरसा, पोस्ट- सहरसा, जिला- सहरसा, बिहार 852201',
   },
   bride: {
