@@ -170,7 +170,7 @@ export function BlessingsSection() {
               transition={{ duration: 1, delay: 2 }}
               className="font-calligraphy text-xl sm:text-2xl text-gold-light"
             >
-              आपकी उपस्थिति से हमारा उत्सव और भी मंगलमय होगा
+              आपकी स्नेहिल उपस्थिति इस पावन अवसर को और अधिक पावन एवं स्मरणीय बनाएगी।
             </motion.p>
           </div>
 

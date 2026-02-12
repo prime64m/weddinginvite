@@ -13,7 +13,7 @@ export const WEDDING_CONFIG = {
 
   // Venue details
   venue: {
-    name: 'हमारे निवास पर (मिश्रा परिवार), ग्राम सरिसव (पोस्ट बेनीपट्टी), जिला मधुबनी – बिहार',
+    name: 'हमारे निवास स्थल (मिश्रा परिवार), ग्राम सरिसव (पोस्ट बेनीपट्टी), जिला मधुबनी – बिहार',
     address: '१२३ हेरिटेज रोड, जयपुर, राजस्थान',
     googleMapsUrl: 'https://maps.app.goo.gl/1dzcPQMprHMpZz8v9',
   },
@@ -25,12 +25,12 @@ export const WEDDING_CONFIG = {
   // Groom & Bride details for cards (Hindi) - Groom first as per card
   groom: {
     name: 'चि. सौरभ आनंद',
-    parentNames: 'सुपुत्र श्री राजनीश शेखर झा',
+    parentNames: 'सुपुत्र श्री रजनीश शेखर झा एवं स्व. वंदना झा',
     details: 'निवासी- आज़ाद चौक सहरसा, पोस्ट- सहरसा, जिला- सहरसा, बिहार 852201',
   },
   bride: {
     name: 'आयु. प्रिया मिश्रा',
-    parentNames: 'सुपुत्री श्री ललित मिश्रा',
+    parentNames: 'सुपुत्री सुश्री ललिता मिश्रा एवं मुन्नी मिश्रा',
     details: 'निवासी- ग्राम-सरिसव, पोस्ट-बेनीपट्टी, जिला- मधुबनी, बिहार 847223',
   },
 
@@ -46,7 +46,7 @@ export const WEDDING_CONFIG = {
     {
       name: 'विवाह समारोह',
       date: '9 मार्च 2026',
-      time: '6:00 PM',
+      time: '9:00 PM onwards',
       description: 'मुख्य विवाह समारोह',
       place: '',
     },
@@ -57,7 +57,7 @@ export const WEDDING_CONFIG = {
 
   // Blessing quote (Hindi)
   blessingQuote:
-    'स्नेह, संस्कार और विश्वास का पावन संगम।',
+    'प्रेम, परंपरा और आस्था से सुसज्जित यह पावन मिलन,\nसंस्कारों की गरिमा में बंधा नवजीवन का मंगल प्रारंभ।',
 
   // RSVP
   rsvpFormUrl: 'https://forms.gle/your-rsvp-form-id',
