@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.25">
+  <!-- Stylized Lord Ganesha silhouette - auspicious for weddings -->
+  <ellipse cx="100" cy="180" rx="70" ry="35" fill="#D4AF37" fill-opacity="0.15"/>
+  <circle cx="100" cy="95" r="45" fill="#D4AF37" fill-opacity="0.1"/>
+  <path d="M70 95 Q100 75 130 95 Q125 115 100 120 Q75 115 70 95" fill="#D4AF37" fill-opacity="0.12"/>
+  <!-- Trunk -->
+  <path d="M100 130 Q105 155 100 180 Q95 155 100 130" stroke="#D4AF37" fill="none"/>
+  <!-- Ears -->
+  <ellipse cx="55" cy="85" rx="15" ry="25" fill="#D4AF37" fill-opacity="0.08"/>
+  <ellipse cx="145" cy="85" rx="15" ry="25" fill="#D4AF37" fill-opacity="0.08"/>
+  <!-- Crown/headpiece -->
+  <path d="M70 55 L100 35 L130 55 L120 70 L80 70 Z" fill="#D4AF37" fill-opacity="0.15"/>
+</svg>
