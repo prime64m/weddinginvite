@@ -11,6 +11,7 @@ import { FinalSection } from '@/components/sections/FinalSection';
 import { CountdownTimer } from '@/components/CountdownTimer';
 import { ShlokaBackground } from '@/components/ShlokaBackground';
 import { TraditionalWeddingCard } from '@/components/TraditionalWeddingCard';
+import { FullScreenSlideshow } from '@/components/FullScreenSlideshow';
 import { WEDDING_CONFIG } from '@/config/wedding';
 import { motion } from 'framer-motion';
 
@@ -27,17 +28,16 @@ export default function Home() {
       {/* Animated shloka background */}
       {hasEntered && <ShlokaBackground />}
 
-
-      {/* Main content - scrollable sections (visible after entering) */}
+      {/* Main content - full-screen slideshow (visible after entering) */}
       {hasEntered && (
-        <div className="relative z-10">
-          {/* Traditional Wedding Card Header */}
-          <section className="flex flex-col items-center justify-center px-4 sm:px-6 pt-8 sm:pt-12 pb-4">
+        <FullScreenSlideshow interval={4000}>
+          {/* 1 — Traditional Wedding Card */}
+          <section className="flex flex-col items-center justify-center px-4 sm:px-6">
             <TraditionalWeddingCard />
           </section>
 
-          {/* Countdown Section */}
-          <section className="flex flex-col min-h-[35vh] sm:min-h-[40vh] items-center justify-center px-4 sm:px-6 py-12 sm:py-16">
+          {/* 2 — Countdown */}
+          <section className="flex flex-col items-center justify-center px-4 sm:px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -53,12 +53,21 @@ export default function Home() {
             </motion.div>
           </section>
 
+          {/* 3 — वर और वधू */}
           <BrideGroomSection />
+
+          {/* 4 — मांगलिक कार्यक्रम */}
           <EventsSection />
+
+          {/* 5 — स्थल */}
           <VenueSection />
+
+          {/* 6 — आशीर्वाद */}
           <BlessingsSection />
+
+          {/* 7 — अंत */}
           <FinalSection />
-        </div>
+        </FullScreenSlideshow>
       )}
 
       {/* Floating music control */}

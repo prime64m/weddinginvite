@@ -33,11 +33,11 @@ export function BlessingsSection() {
   return (
     <section
       ref={ref}
-      className="relative px-4 sm:px-6 py-16 sm:py-24 flex flex-col items-center justify-center overflow-hidden"
+      className="relative px-3 sm:px-6 py-4 sm:py-12 flex flex-col items-center justify-center overflow-hidden"
     >
       {/* CSS petal rain - decorative only */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        {[...Array(15)].map((_, i) => (
+        {[...Array(8)].map((_, i) => (
           <motion.div
             key={i}
             initial={{ opacity: 0, y: -20 }}
@@ -79,27 +79,27 @@ export function BlessingsSection() {
           <motion.div
             animate={{ rotate: [0, 5, -5, 0] }}
             transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute top-2 left-2 text-3xl sm:text-4xl"
+            className="absolute top-1 left-1 text-xl sm:text-4xl"
           >
             🔔
           </motion.div>
           <motion.div
             animate={{ rotate: [0, -5, 5, 0] }}
             transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
-            className="absolute top-2 right-2 text-3xl sm:text-4xl"
+            className="absolute top-1 right-1 text-xl sm:text-4xl"
           >
             🔔
           </motion.div>
 
           {/* Top Center - Ganesh */}
-          <div className="flex justify-center pt-3">
+          <div className="flex justify-center pt-2">
             <motion.div
               initial={{ scale: 0 }}
               animate={isInView ? { scale: 1 } : {}}
               transition={{ duration: 0.8, delay: 0.3 }}
               className="text-center"
             >
-              <p className="text-gold-light font-serif text-lg sm:text-xl font-semibold">॥ श्री गणेशाय नमः ॥</p>
+              <p className="text-gold-light font-serif text-sm sm:text-xl font-semibold">॥ श्री गणेशाय नमः ॥</p>
             </motion.div>
           </div>
 
@@ -108,7 +108,7 @@ export function BlessingsSection() {
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
             transition={{ duration: 1, delay: 0.5 }}
-            className="text-center px-4 py-2 text-gold-accent/70 font-serif text-xs sm:text-sm"
+            className="text-center px-4 py-1 text-gold-accent/70 font-serif text-[10px] sm:text-sm"
           >
             <p>मंगलम् भगवान विष्णुः। मंगलम् गरुडध्वजः।</p>
             <p>मंगलम् पुण्डरीकाक्षः। मंगलम् तनोहरि॥</p>
@@ -119,34 +119,34 @@ export function BlessingsSection() {
             initial={{ scale: 0.8, opacity: 0 }}
             animate={isInView ? { scale: 1, opacity: 1 } : {}}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="text-center py-2"
+            className="text-center py-1"
           >
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-calligraphy text-gold-light drop-shadow-[0_2px_4px_rgba(212,175,55,0.4)]">
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-calligraphy text-gold-light drop-shadow-[0_2px_4px_rgba(212,175,55,0.4)]">
               ❧ {HINDI.blessings} ❧
             </h2>
           </motion.div>
 
           {/* Horizontal Decorative Line */}
-          <div className="flex items-center justify-center gap-4 px-6 py-2">
+          <div className="flex items-center justify-center gap-4 px-6 py-1">
             <div className="flex-1 h-0.5 bg-gradient-to-r from-transparent via-gold-accent/50 to-gold-accent" />
             <span className="text-gold-light text-xl">✦</span>
             <div className="flex-1 h-0.5 bg-gradient-to-l from-transparent via-gold-accent/50 to-gold-accent" />
           </div>
 
           {/* Blessings Content */}
-          <div className="px-4 sm:px-8 py-8 text-center">
+          <div className="px-3 sm:px-8 py-4 sm:py-8 text-center">
             <motion.blockquote
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : {}}
               transition={{ duration: 1 }}
-              className="max-w-2xl mx-auto font-serif text-base sm:text-lg md:text-xl text-ivory-warm leading-relaxed"
+              className="max-w-2xl mx-auto font-serif text-sm sm:text-lg md:text-xl text-ivory-warm leading-relaxed"
             >
               {displayText}
               {!isTypingComplete && <span className="animate-pulse">|</span>}
             </motion.blockquote>
 
             {/* Division Line */}
-            <div className="flex items-center justify-center gap-2 py-6">
+            <div className="flex items-center justify-center gap-2 py-3">
               <motion.span
                 animate={{ scale: [1, 1.2, 1] }}
                 transition={{ duration: 2, repeat: Infinity }}
@@ -168,7 +168,7 @@ export function BlessingsSection() {
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : {}}
               transition={{ duration: 1, delay: 2 }}
-              className="font-calligraphy text-xl sm:text-2xl text-gold-light"
+              className="font-calligraphy text-base sm:text-2xl text-gold-light"
             >
               आपकी स्नेहिल उपस्थिति इस पावन अवसर को और अधिक पावन एवं स्मरणीय बनाएगी।
             </motion.p>

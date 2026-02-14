@@ -32,7 +32,7 @@ html {
 }
 
 body {
-  overflow-x: hidden;
+  overflow: hidden;
   background: #5A0018;
   color: #FFD700;
 }
@@ -96,4 +96,77 @@ body {
 /* Text colors for red-maroon theme */
 .text-dark {
   color: #FFD700;
+}
+
+/* ── Slideshow ── */
+.slideshow-container {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.slideshow-section {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  /* use dynamic viewport height on mobile */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+}
+
+/* Dot indicator strip */
+.slideshow-dots {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 50;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(74, 0, 18, 0.65);
+  backdrop-filter: blur(6px);
+}
+
+.slideshow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(212, 175, 55, 0.7);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.slideshow-dot.active {
+  background: #D4AF37;
+  box-shadow: 0 0 6px rgba(212, 175, 55, 0.6);
+  transform: scale(1.3);
+}
+
+/* Paused badge */
+.slideshow-paused-indicator {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  font-size: 0.75rem;
+  color: #FFD700;
+  background: rgba(74, 0, 18, 0.7);
+  backdrop-filter: blur(6px);
+  padding: 4px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  pointer-events: none;
 }
